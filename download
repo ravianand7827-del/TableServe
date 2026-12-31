@@ -1,0 +1,5 @@
+﻿SECRET_KEY=TableServe-Secret-Change-Before-Deployment
+DATABASE_URL=sqlite:///tableserve-dev.db
+ADMIN_USER=owner
+ADMIN_PASSWORD_HASH=scrypt:32768:8:1$cRWAzbUJeVbkhHXK$c03b4a8a681ee51833bac53a2d60268dd6eebb24c7f2c75613d0b1b849bd3fc73721777c6379e347aaaee9d670b1789bb07cd461a86ff6287a90e72390706169
+PORT=5000
